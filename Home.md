@@ -1,10 +1,9 @@
-# Welcome to the Wordpress-extensible-plugin-example wiki!
-![](https://github.com/user-attachments/assets/08ccf061-8956-4567-8f36-194914305d57)
+### Developer docs
+[Actions and Filters](https://github.com/Dinamiko/Wordpress-extensible-plugin-example/wiki/Actions-and-Filters)
 
-### This is H3
-Some text here
+[Modular plugin architecture](https://github.com/Dinamiko/Wordpress-extensible-plugin-example/wiki/Modular-plugin-architecture)
 
-Just a list:
-* Foo
-   * Bar
-      * Baz
+[Testing Setup](https://Dinamiko/Wordpress-extensible-plugin-example/wiki/wiki/Testing-Setup)
+
+### Plugin repository
+[Maintenance](https://github.com/Dinamiko/Wordpress-extensible-plugin-example/wiki/Maintenance)
